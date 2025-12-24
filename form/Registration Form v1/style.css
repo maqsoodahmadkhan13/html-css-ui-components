@@ -1,0 +1,71 @@
+.registration-form {
+  display: flex;
+  flex-wrap: nowrap;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  box-shadow: 0.2rem 0.2rem 1rem rgba(0, 0, 0, 0.5);
+  border-radius: 1rem;
+  width: 50vw;
+  padding: 1.8rem;
+  margin: 10% auto;
+  background: #f0f0f0;
+  -webkit-border-radius: 1rem;
+  -moz-border-radius: 1rem;
+  -ms-border-radius: 1rem;
+  -o-border-radius: 1rem;
+}
+.registration-form h2,
+p {
+  margin: 0.4rem 0;
+}
+.registration-form p:nth-child(2) {
+  margin-bottom: 0.8rem;
+  font-size: 1rem;
+}
+.registration-form .flex {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0.6rem 0;
+}
+.registration-form .flex input[type="text"] {
+  width: 40%;
+  border: none;
+  outline: none;
+  height: 2.4rem;
+  padding-left: 1rem;
+}
+.registration-form input.input {
+  width: 100%;
+  height: 2.4rem;
+  padding-left: 1rem;
+  border: none;
+  outline: none;
+  margin: 0.5rem 0;
+}
+.form-button {
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: space-between;
+  gap: 20px;
+}
+.registration-form button {
+  margin-right: 1rem;
+  padding: 5px 20px;
+  width: 100%;
+  height: 2.4rem;
+  border: none;
+  outline: none;
+  background: #007BFF;
+  border-radius: 10px;
+  color: #fff;
+  font-weight: 500;
+  cursor: pointer;
+  box-shadow: 0.2rem 0.2rem 0.4rem rgba(0, 0, 0, 0.2);
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10px;
+  -ms-border-radius: 10px;
+  -o-border-radius: 10px;
+}

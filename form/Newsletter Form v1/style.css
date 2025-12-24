@@ -1,0 +1,61 @@
+
+
+
+.subscribe {
+  width: 330px;
+  margin: 10% auto;
+  padding: 30px 20px;
+  background: lightsalmon;
+  box-shadow: 0 0 0 10px rgba(255, 99, 71, 0.2),
+    15px 15px 20px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10px;
+  -ms-border-radius: 10px;
+  -o-border-radius: 10px;
+}
+.subscribe h3 {
+  text-align: center;
+  margin-bottom: 5px;
+}
+.subscribe p {
+  text-align: center;
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+.subscribe .input {
+  width: 100%;
+  display: flex;
+  padding: 3px;
+  border: 1px dashed #fff;
+  gap: 5px;
+  border-radius: 2px;
+  -webkit-border-radius: 2px;
+  -moz-border-radius: 2px;
+  -ms-border-radius: 2px;
+  -o-border-radius: 2px;
+}
+.subscribe .input input {
+  padding: 8px 18px;
+  border: none;
+  outline: none;
+  border-radius: 3px;
+  -webkit-border-radius: 3px;
+  -moz-border-radius: 3px;
+  -ms-border-radius: 3px;
+  -o-border-radius: 3px;
+}
+.subscribe .input button {
+  padding: 8px 12px;
+  width: 120px;
+  outline: none;
+  border: none;
+  background: #19f;
+  color: #fff;
+  cursor: pointer;
+  border-radius: 5px;
+  -webkit-border-radius: 5px;
+  -moz-border-radius: 5px;
+  -ms-border-radius: 5px;
+  -o-border-radius: 5px;
+}
